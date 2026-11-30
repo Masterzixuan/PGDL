@@ -1,0 +1,8 @@
+torch
+numpy
+timm
+einops
+xarray
+tqdm
+netCDF4
+zarr

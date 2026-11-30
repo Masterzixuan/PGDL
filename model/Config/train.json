@@ -1,0 +1,29 @@
+{
+    "model": {
+        "img_size": [144, 360],
+        "window_size": 6,
+        "patch_size": 4,
+        "num_vars": 11,
+        "idx_sm1": 0,
+        "idx_sm2": 1,
+        "idx_sm3": 2,
+        "idx_sm4": 3,
+        "idx_p": 4,
+        "embed_dim": 128,
+        "num_heads": 11,
+        "depths": [2, 2],
+        "mlp_ratio": 4,
+        "drop_path": 0.2,
+        "drop_rate": 0.2,
+        "attn_drop": 0.0
+    },
+    "training": {
+        "batch_size": 8,
+        "num_epochs": 100,
+        "learning_rate": 5e-4,
+        "warmup_epochs": 10,
+        "min_lr": 5e-5,
+        "cache_in_memory": false,
+        "pt_mmap": true
+    }
+}
